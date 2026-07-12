@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments and IDE files
+.venv/
+.idea/
+.vscode/
+
+# Local data and generated experiment outputs
+data/raw/*
+!data/raw/README.md
+outputs/*
+!outputs/README.md
+
+# Large generated files, kept out of GitHub by default
+*.model
+*.model.*
+*.npy
+
+# OS and Office temporary files
+.DS_Store
+Thumbs.db
+~$*
