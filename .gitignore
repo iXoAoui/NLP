@@ -18,6 +18,34 @@ outputs/*
 *.model
 *.model.*
 *.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.npz
+*.bin
+*.ckpt
+*.log
+log
+
+# NLP_EXP2：THUCNews 数据集（约 27MB，含 300 维词向量）
+NLP_EXP2/THUCNews/*
+!NLP_EXP2/THUCNews/README.md
+NLP_EXP2/.DS_Store
+
+# NLP_EXP3：CTB5.1 树库 + 预训练词向量（约 3.2GB），Save_All 为模型与中间结果（约 167MB）
+NLP_EXP3/Data/*
+!NLP_EXP3/Data/README.md
+NLP_EXP3/Save_All/
+
+# NLP_EXP4：ResumeNER 数据与预训练词向量（约 6MB），ckpts 为训练好的模型（约 44MB）
+NLP_EXP4/ResumeNER/*
+!NLP_EXP4/ResumeNER/README.md
+NLP_EXP4/ckpts/
+
+# NLP_EXP6：本地环境变量文件（存放 API Key，绝不能上传）
+NLP_EXP6/.env
+*.env.local
 
 # OS and Office temporary files
 .DS_Store

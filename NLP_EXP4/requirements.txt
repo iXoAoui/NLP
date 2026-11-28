@@ -1,0 +1,6 @@
+torch>=1.10
+numpy>=1.24
+tqdm>=4.65
+sklearn-crfsuite>=0.3.6
+python-crfsuite>=0.9.6
+tabulate>=0.8.3
